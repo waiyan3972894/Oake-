@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Job List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>အုတ်စာရင်း ထည့်သွင်းရန်</h2>
+        <form id="jobForm">
+            <input type="date" id="date" required>
+            <input type="text" id="location" placeholder="နေရာ" required>
+            <input type="text" id="detail1" placeholder="အုတ်လုံး ၂၁၀၀" required>
+            <input type="text" id="detail2" placeholder="အုတ်လုံး ၂၅၀၀">
+            <button type="submit">စာရင်းသွင်းမည်</button>
+        </form>
+
+        <hr>
+
+        <table id="jobTable">
+            <thead>
+                <tr>
+                    <th>ရက်စွဲ</th>
+                    <th>နေရာ</th>
+                    <th>အုတ်လုံး</th>
+                    <th>အုတ်လုံး</th>
+                </tr>
+            </thead>
+            <tbody id="tbody">
+                </tbody>
+        </table>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
